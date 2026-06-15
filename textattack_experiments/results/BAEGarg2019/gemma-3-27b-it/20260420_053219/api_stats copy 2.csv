@@ -1,0 +1,4 @@
+model,total_calls,avg_per_question
+google/gemma-3-27b-it,3755,75.1
+google/gemma-3-12b-it,4111,82.22
+google/gemma-3-4b-it,3666,73.32

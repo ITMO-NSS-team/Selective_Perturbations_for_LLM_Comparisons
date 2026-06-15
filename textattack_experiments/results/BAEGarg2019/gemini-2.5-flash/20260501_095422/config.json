@@ -1,0 +1,18 @@
+{
+  "attack_recipe": "BAEGarg2019",
+  "target_model": "google/gemini-2.5-flash",
+  "other_models": [
+    "qwen/qwen3.5-9b",
+    "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "mmlu_subjects": [
+    "all"
+  ],
+  "mmlu_split": "dev",
+  "selective": true,
+  "maximize": false,
+  "improve": false,
+  "max_examples": 50,
+  "start_example": 0,
+  "timestamp": "20260501_095422"
+}

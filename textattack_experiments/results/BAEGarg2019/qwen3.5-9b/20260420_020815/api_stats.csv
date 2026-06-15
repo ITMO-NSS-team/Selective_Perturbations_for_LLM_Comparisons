@@ -1,0 +1,4 @@
+model,total_calls,avg_per_question
+qwen/qwen3.5-9b,6159,123.18
+google/gemma-3-12b-it,6772,135.44
+meta-llama/llama-3.1-8b-instruct,6100,122.0

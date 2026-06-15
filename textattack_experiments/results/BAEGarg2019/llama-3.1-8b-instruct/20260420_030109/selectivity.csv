@@ -1,0 +1,4 @@
+model,orig_acc,adv_acc,drop,asr,n
+meta-llama/llama-3.1-8b-instruct,0.56,0.16,0.4,0.7142857142857143,50
+google/gemma-3-12b-it,0.7,0.66,0.04,0.05714285714285714,50
+qwen/qwen3.5-9b,0.72,0.7,0.02,0.027777777777777776,50

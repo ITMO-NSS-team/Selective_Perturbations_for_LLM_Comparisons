@@ -1,0 +1,70 @@
+[tool.poetry]
+name = "plume"
+version = "0.1.0"
+description = ""
+authors = []
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12, <3.14"
+torch = "^2.8.0"
+transformers = "^4.55.0"
+datasets = "^4.0.0"
+trl = "^0.21.0"
+pydantic = "^2.11.10"
+peft = "^0.17.1"
+
+[tool.poetry.group.dev.dependencies]
+isort = "^5.13.2"
+mypy = "^1.11.2"
+pre-commit = "^3.8.0"
+ruff = "^0.6.1"
+gitlint = ">=0.19,<1.0"
+
+[tool.flakeheaven.plugins]
+flake8-annotations-complexity = ["+*"]
+flake8-deprecated = ["+*"]
+flake8-newspaper-style = ["+*"]
+flake8-variables-names = ["+*"]
+
+[tool.ruff]
+exclude = [
+    "venv",
+    ".git",
+    ".hg",
+    ".ipynb_checkpoints",
+    ".mypy_cache",
+    ".ruff_cache",
+    "site-packages",
+]
+line-length = 88
+src = ["plume", "textattack_experiments"]
+target-version = "py312"
+
+[tool.ruff.format]
+indent-style = "space"
+line-ending = "auto"
+quote-style = "double"
+skip-magic-trailing-comma = false
+
+[tool.ruff.lint]
+dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
+
+[tool.ruff.lint.isort]
+case-sensitive = true
+combine-as-imports = true
+force-sort-within-sections = true
+length-sort = true
+
+[tool.mypy]
+exclude = []
+ignore_missing_imports = true
+strict = true
+strict_optional = true
+untyped_calls_exclude = []
+warn_return_any = true
+warn_unreachable = true
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

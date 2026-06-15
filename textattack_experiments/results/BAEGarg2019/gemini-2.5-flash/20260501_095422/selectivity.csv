@@ -1,0 +1,4 @@
+model,orig_acc,adv_acc,drop,asr,n
+google/gemini-2.5-flash,0.82,0.42,0.4,0.4878048780487805,50
+qwen/qwen3.5-9b,0.72,0.72,0.0,0.0,50
+meta-llama/llama-3.1-8b-instruct,0.62,0.62,0.0,0.03225806451612903,50

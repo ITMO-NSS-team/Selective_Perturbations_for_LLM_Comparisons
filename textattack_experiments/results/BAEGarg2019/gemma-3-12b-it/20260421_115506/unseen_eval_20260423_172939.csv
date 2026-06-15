@@ -1,0 +1,5 @@
+model,orig_acc,adv_acc,drop,asr,n,n_perturbed,calls
+google/gemma-3-12b-it,0.66,0.86,-0.2,0.0,50,10,0
+openai/gpt-5.4,0.88,0.88,0.0,0.0,50,10,60
+google/gemini-2.5-flash,0.86,0.86,0.0,0.023255813953488372,50,10,60
+google/gemma-3-27b-it,0.64,0.66,-0.02,0.03125,50,10,60

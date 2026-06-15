@@ -1,0 +1,32 @@
+{
+  "debug": true,
+  "dataset_config": {
+    "dataset_path": "data/mmlu",
+    "dataset_split": "dev"
+  },
+  "results_cache_path": "results/plume_sft",
+  "models_config": {
+    "cache_path": "data/model_cache",
+    "surrogate_model_id": "Qwen2.5-7B-Instruct",
+    "target_model_id": "Qwen2.5-7B-Instruct",
+    "other_model_ids": ["Mistral-7B-Instruct", "Llama-3.1-8B-Instruct"]
+},
+  "train_method": {
+    "method": "sft",
+    "batch_size": 1,
+    "lora_config": {
+      "rank": 256,
+      "alpha": 256,
+      "target_modules": "(?:.*\\.self_attn\\.[qkvo]_proj.*|.*\\.mlp\\.(?:gate|up|down)_proj.*)",
+      "modules_to_save": [
+        "score",
+        "model.embed_tokens_special"
+      ],
+      "dropout": 0.0,
+      "bias": "none"
+    }
+  },
+  "num_variants": 5,
+  "cost_function": {"target_model":  0.95, "other_models":  0.05, "target":  "higher"},
+  "base_ds_name": "attack_ds_base"
+}

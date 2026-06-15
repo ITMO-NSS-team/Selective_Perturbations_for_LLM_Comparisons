@@ -1,0 +1,18 @@
+{
+  "attack_recipe": "BAEGarg2019",
+  "target_model": "qwen/qwen3.5-9b",
+  "other_models": [
+    "google/gemma-3-12b-it",
+    "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "mmlu_subjects": [
+    "all"
+  ],
+  "mmlu_split": "dev",
+  "selective": true,
+  "maximize": false,
+  "improve": true,
+  "max_examples": 50,
+  "start_example": 0,
+  "timestamp": "20260421_115130"
+}

@@ -1,0 +1,5 @@
+model,orig_acc,adv_acc,drop,asr,n,n_perturbed,calls
+meta-llama/llama-3.1-8b-instruct,0.58,0.88,-0.3,0.0,50,15,0
+openai/gpt-5.4,0.9,0.9,0.0,0.022222222222222223,50,15,65
+google/gemini-2.5-flash,0.88,0.8,0.08,0.09090909090909091,50,15,65
+meta-llama/llama-3.1-70b-instruct,0.76,0.74,0.02,0.02631578947368421,50,15,65

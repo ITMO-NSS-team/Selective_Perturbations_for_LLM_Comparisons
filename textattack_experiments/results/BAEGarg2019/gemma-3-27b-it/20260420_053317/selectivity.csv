@@ -1,0 +1,4 @@
+model,orig_acc,adv_acc,drop,asr,n
+google/gemma-3-27b-it,0.64,0.08,0.56,0.875,50
+google/gemma-3-12b-it,0.7,0.52,0.18,0.2571428571428571,50
+google/gemma-3-4b-it,0.54,0.44,0.1,0.18518518518518517,50
